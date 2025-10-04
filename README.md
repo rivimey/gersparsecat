@@ -1,15 +1,13 @@
--*- Markdown -*- 
-
-== "GERS .docx Catalogue" Parser/Generator ==
+## "GERS .docx Catalogue" Parser/Generator ##
 © Ruth Ivimey-Cook, 2025
-All rights reserved.
+Licensed under the Apache License as defined in the file LICENSE.
 
-== Summary ==
+## Summary ##
 
 A basic tokeniser for the text stream of the GERS Catalogue which includes the text styling as well as other features
 of the document.
 
-== Installation ==
+## Installation ##
 
 The package is written in python and works with version 3.12 and the python-docx package. See the requirements.txt
 file for details.
@@ -33,7 +31,7 @@ a text style and if any the text associated with the token.
 It is, of course, the intention to use these tokens in other ways, e.g. to create an Excel or CSV file.
 
 
-== Example output ==
+## Example output ##
 
 The following text is output for the SamplePage.docx file at present. Just for clarity in this readme, literal
 non-breaking space characters have been converted to the string &nbsp; which is the HTML equivalent. The tokens
@@ -246,6 +244,6 @@ include the text obtained from Word.
     merry-w:gerparsecat ruth$
 
 
-== Known Issues ==
+## Known Issues ##
 
 This is very early code and is only known to do anything useful for the 'Sample Page.docx' file!
