@@ -1,0 +1,1794 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas"
+            xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex"
+            xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex"
+            xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex"
+            xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex"
+            xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex"
+            xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex"
+            xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex"
+            xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex"
+            xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex"
+            xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+            xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink"
+            xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d"
+            xmlns:o="urn:schemas-microsoft-com:office:office"
+            xmlns:oel="http://schemas.microsoft.com/office/2019/extlst"
+            xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+            xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml"
+            xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing"
+            xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"
+            xmlns:w10="urn:schemas-microsoft-com:office:word"
+            xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+            xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml"
+            xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml"
+            xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex"
+            xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid"
+            xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml"
+            xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du"
+            xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash"
+            xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock"
+            xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex"
+            xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup"
+            xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk"
+            xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml"
+            xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape"
+            mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du wp14">
+    <w:body>
+        <w:p w14:paraId="056B974E" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="left" w:pos="709"/>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418" w:hanging="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:color w:val="FF0000"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>E177</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>1001</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>GER Locomotive Diagram Book used by W.D. Craig, Chief Drau</w:t>
+            </w:r>
+            <w:r>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>ghtsman, Stratford Works c1885</w:t>
+            </w:r>
+            <w:r>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:noBreakHyphen/>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>July 1907. Maintained 1888-1898, 30 Diagrams</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="0B982C62" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="120" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+                <w:t>P. Proud Bequest [201]</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="67EB630C" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="001F1748"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="left" w:pos="709"/>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418" w:hanging="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                    <w:highlight w:val="yellow"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00C56083">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:color w:val="FFC000"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>E44</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>1002</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+            </w:r>
+            <w:r w:rsidRPr="001F1748">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                    <w:highlight w:val="yellow"/>
+                </w:rPr>
+                <w:t xml:space="preserve">Plain buff envelope embossed ‘London &amp; </w:t>
+            </w:r>
+            <w:proofErr w:type="gramStart"/>
+            <w:r w:rsidRPr="001F1748">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                    <w:highlight w:val="yellow"/>
+                </w:rPr>
+                <w:t>North Eastern</w:t>
+            </w:r>
+            <w:proofErr w:type="gramEnd"/>
+            <w:r w:rsidRPr="001F1748">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                    <w:highlight w:val="yellow"/>
+                </w:rPr>
+                <w:t xml:space="preserve"> Railway’ on flap</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="4C43AD15" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="120" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="001F1748">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                    <w:highlight w:val="yellow"/>
+                </w:rPr>
+                <w:t>Mrs. Rickards via W.O. Skeat [071]</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="5B53E3C8" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="left" w:pos="709"/>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418" w:hanging="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="00C56083">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:color w:val="FFC000"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>E44</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>1003</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>Extracts from the Locomotive Magazine:</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="3C5651BD" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="2268" w:hanging="850"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+                <w:t>1003.01</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>View of the Erecting Shop, Stratford Works in 1864 (May 1901 edition)</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="568A9095" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="2268" w:hanging="850"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+                <w:t>1003.02</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>GER ‘Moguls’ and ‘Singles’ of the 245 Class, (15th May 1935 edition)</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="1CD98490" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="120" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+                <w:t>A. Sandwell [088]</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="5FBF5962" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="left" w:pos="709"/>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418" w:hanging="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:color w:val="FF0000"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>E45</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>1004</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t xml:space="preserve">BR(ER) Working Timetable: Passenger Trains: Section </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>A</w:t>
+            </w:r>
+            <w:r>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>: Kings Cross — Doncaster, 10</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                    <w:vertAlign w:val="superscript"/>
+                </w:rPr>
+                <w:t>th</w:t>
+            </w:r>
+            <w:r>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t> September </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>1962—16th June 1963</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="4AD4F2F8" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="120" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+                <w:t>GERS Acquisition</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="667A0349" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="left" w:pos="709"/>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418" w:hanging="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:color w:val="FF0000"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>E45</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>1005</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t xml:space="preserve">BR(ER) Working Timetable: Passenger Trains: Section </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>B</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>: Kings Cross Suburba</w:t>
+            </w:r>
+            <w:r>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>n District; 12</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                    <w:vertAlign w:val="superscript"/>
+                </w:rPr>
+                <w:t>th</w:t>
+            </w:r>
+            <w:r>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t> </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>September 1960—11th June 1962</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="71DCF6A3" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="120" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+                <w:t>GERS Acquisition</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="44EEB35D" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="left" w:pos="709"/>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418" w:hanging="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:color w:val="FF0000"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>E45</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>1006</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t xml:space="preserve">BR(ER) Working Timetable: Passenger Trains: Section </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>B</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>: Kin</w:t>
+            </w:r>
+            <w:r>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>gs Cross Suburban District; 9</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                    <w:vertAlign w:val="superscript"/>
+                </w:rPr>
+                <w:t>th</w:t>
+            </w:r>
+            <w:r>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t> </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>September 1963 — 14th June 1964</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="1463E336" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="120" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+                <w:t>GERS Acquisition</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="57103BB9" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="left" w:pos="709"/>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418" w:hanging="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:color w:val="FF0000"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>E45</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>1007</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t xml:space="preserve">BR(ER) Working Timetable: Passenger Trains: Section </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>B</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>: King</w:t>
+            </w:r>
+            <w:r>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>s Cross Suburban District; 18</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                    <w:vertAlign w:val="superscript"/>
+                </w:rPr>
+                <w:t>th</w:t>
+            </w:r>
+            <w:r>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t> April </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>1966 — 5th March 1967</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="24D00F63" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="120" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+                <w:t>GERS Acquisition</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="5CEB0103" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="left" w:pos="709"/>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418" w:hanging="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:color w:val="FF0000"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>E45</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>1008</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t xml:space="preserve">BR(ER) Working Timetable: Passenger Trains: Section </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>B</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>: Kin</w:t>
+            </w:r>
+            <w:r>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>gs Cross Suburban District; 6</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                    <w:vertAlign w:val="superscript"/>
+                </w:rPr>
+                <w:t>th</w:t>
+            </w:r>
+            <w:r>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t> March </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>1967 — 5th May 1968</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="3E92A4D6" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="120" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+                <w:t>GERS Acquisition</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="1ACA69EE" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="left" w:pos="709"/>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418" w:hanging="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:color w:val="FF0000"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>E45</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>1009</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t xml:space="preserve">BR(ER) Working Timetable: Passenger Trains: Section </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>D</w:t>
+            </w:r>
+            <w:r>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>: Lincoln Area; 18 June 1962 —9 </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>September 1962</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="624E8E2D" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="120" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+                <w:t>GERS Acquisition</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="7AB12F75" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="left" w:pos="709"/>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418" w:hanging="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:color w:val="FF0000"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>E45</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>1010</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t xml:space="preserve">BR(ER) Working Timetable: Passenger Trains: Section </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>D</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>: Lincoln Area; 9 September 1963 — 14</w:t>
+            </w:r>
+            <w:r>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t> </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>June 1964</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="7A7696E8" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="120" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+                <w:t>GERS Acquisition</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="328848C7" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="left" w:pos="709"/>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418" w:hanging="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:color w:val="FF0000"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>E45</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>1011</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t xml:space="preserve">BR(ER) Working Timetable: Passenger Trains: Section </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>D</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t xml:space="preserve">: </w:t>
+            </w:r>
+            <w:r>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>Lincoln Area; 18 April 1966 — 5 March </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>1967</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="315CD5EE" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="120" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+                <w:t>GERS Acquisition</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="5187EAEB" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="left" w:pos="709"/>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418" w:hanging="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:color w:val="FF0000"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>E45</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>1012</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t xml:space="preserve">BR(ER) Working Timetable: Passenger Trains: Section </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>F</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>: Cambridge, Ipswich, Norwich &amp; Branches; 17th June 1963 — 14th June 1964</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="664C22F1" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="120" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+                <w:t>J. Collins</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="11E57522" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="left" w:pos="709"/>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418" w:hanging="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:color w:val="FF0000"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>E45</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>1013</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t xml:space="preserve">BR(ER) Working Timetable: Passenger Trains: Section </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>F:</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t xml:space="preserve"> Cambridge, Ipswich, Norwich &amp; Branches; Supplement No. 3 from 5th September 1966</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="2ACB5D50" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="120" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+                <w:t>GERS Acquisition</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="56C7963C" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="left" w:pos="709"/>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418" w:hanging="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:color w:val="FF0000"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>E45</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>1014</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t xml:space="preserve">BR(ER) Working Timetable: Passenger Trains: Section </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>F</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>: Cambridge, Ipswich, Norwich &amp; Branches; 18th April 1966 — 5th March 1967</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="41DB6346" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="120" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+                <w:t>GERS Acquisition</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="187C485A" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="left" w:pos="709"/>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418" w:hanging="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:color w:val="FF0000"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>E45</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>1015</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t xml:space="preserve">BR(ER) Working Timetable: Passenger Trains: Section </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>G</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>: Hertford East, Bishops Stortford, Cambridge &amp; Branches: 14th June 1965 — 17th April 1966
+                </w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="72F068F4" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="120" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+                <w:t>GERS Acquisition</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="0BF744B1" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="left" w:pos="709"/>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418" w:hanging="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:color w:val="FF0000"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>E45</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>1016</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t xml:space="preserve">BR(ER) Working Timetable: Passenger Trains: Section </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>G</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>: Hertford East, Bishops Stortford, Cambridge &amp; Branches: 18th April 1966 — 5th March 1967
+                </w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="2812EB15" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="120" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+                <w:t>GERS Acquisition</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="78D1419E" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="left" w:pos="709"/>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="0" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418" w:hanging="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:color w:val="FF0000"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>E45</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t>1017</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:tab/>
+                <w:t xml:space="preserve">BR(ER) Working Timetable: Passenger Trains: Section </w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>G</w:t>
+            </w:r>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:sz w:val="20"/>
+                    <w:szCs w:val="20"/>
+                </w:rPr>
+                <w:t>: Hertford East, Bishops Stortford, Cambridge &amp; Branches: Supplement No. 2 from 5th September
+                    1966
+                </w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="0ECF450F" w14:textId="77777777" w:rsidR="004A77DF" w:rsidRPr="000702A5"
+             w:rsidRDefault="004A77DF" w:rsidP="004A77DF">
+            <w:pPr>
+                <w:tabs>
+                    <w:tab w:val="right" w:pos="9638"/>
+                </w:tabs>
+                <w:spacing w:after="120" w:line="240" w:lineRule="auto"/>
+                <w:ind w:left="1418"/>
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+            </w:pPr>
+            <w:r w:rsidRPr="000702A5">
+                <w:rPr>
+                    <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+                    <w:b/>
+                    <w:sz w:val="18"/>
+                    <w:szCs w:val="18"/>
+                </w:rPr>
+                <w:t>GERS Acquisition</w:t>
+            </w:r>
+        </w:p>
+        <w:p w14:paraId="69C364AA" w14:textId="77777777" w:rsidR="00E429F0" w:rsidRDefault="00E429F0"/>
+        <w:sectPr w:rsidR="00E429F0">
+            <w:pgSz w:w="11906" w:h="16838"/>
+            <w:pgMar w:top="1440" w:right="1440" w:bottom="1440" w:left="1440" w:header="708" w:footer="708"
+                     w:gutter="0"/>
+            <w:cols w:space="708"/>
+            <w:docGrid w:linePitch="360"/>
+        </w:sectPr>
+    </w:body>
+</w:document>
